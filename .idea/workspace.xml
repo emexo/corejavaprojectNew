@@ -7,26 +7,10 @@
     <option name="selectedModelId" value="auto" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c39e1887-1991-4b5d-a548-61f701555dd6" name="Changes" comment="Encapsulation example">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/ArrayListExample.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/EmpNameComparator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/exception/InvalidAgeException.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/refelection/Employee.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/refelection/EmployeeMain.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="c39e1887-1991-4b5d-a548-61f701555dd6" name="Changes" comment="Reflection example">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/enum1/AccountMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/enum1/AccountType.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/corejava.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/corejava.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/array/Array.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/array/Array.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Employee.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/collection/map/MapExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/map/MapExample.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/collection/set/SetExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/set/SetExample.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/ExceptionExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/exception/ExceptionExample.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/ExceptionExample1.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/ExceptionExample2.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/FileNotFoundException.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/InvalidInput.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/oops/inheritance/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/oops/inheritance/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -215,61 +199,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000129548891" />
-      <entry key="MS500" value="1.0419307069621615" />
-      <entry key="S2" value="1.5231855549470295" />
-      <entry key="S5" value="2.249115950879447" />
-      <entry key="S10" value="2.8790204837852045" />
-      <entry key="S30" value="3.982135019087165" />
-      <entry key="S60" value="5.2274306429645145" />
-      <entry key="M2" value="7.310317489748128" />
-      <entry key="M5" value="12.016430500719842" />
-      <entry key="M10" value="16.40645278108072" />
-      <entry key="M15" value="18.75198143280737" />
-      <entry key="M30" value="21.843392634139487" />
-      <entry key="H1" value="23.763141899379956" />
-      <entry key="H2" value="24.83815725551179" />
-      <entry key="H4" value="25.40770940468394" />
-      <entry key="D1" value="25.899659840663553" />
-      <entry key="W1" value="25.98562527867061" />
+      <entry key="MS100" value="5.752340194530004E-137" />
+      <entry key="MS500" value="5.648965371318933E-28" />
+      <entry key="S2" value="1.5416728638266785E-7" />
+      <entry key="S5" value="0.0018845279844575014" />
+      <entry key="S10" value="0.043623544662334604" />
+      <entry key="S30" value="0.44518712891786055" />
+      <entry key="S60" value="1.028479487066459" />
+      <entry key="M2" value="1.8554541693301978" />
+      <entry key="M5" value="4.913308637927875" />
+      <entry key="M10" value="10.499863950502258" />
+      <entry key="M15" value="14.605248563662697" />
+      <entry key="M30" value="21.171040452312134" />
+      <entry key="H1" value="25.89216109253194" />
+      <entry key="H2" value="28.746822170834648" />
+      <entry key="H4" value="30.319892749326858" />
+      <entry key="D1" value="31.71221014841194" />
+      <entry key="W1" value="31.95869223493915" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.973686954731463E-219" />
-      <entry key="MS500" value="1.9781886552274942E-44" />
-      <entry key="S2" value="1.4772930777056662E-11" />
-      <entry key="S5" value="6.695077611083845E-5" />
-      <entry key="S10" value="0.011461540582614036" />
-      <entry key="S30" value="0.3643870001988818" />
-      <entry key="S60" value="1.0390317473920312" />
-      <entry key="M2" value="2.8086000071708197" />
-      <entry key="M5" value="9.59618390370117" />
-      <entry key="M10" value="18.39682477734463" />
-      <entry key="M15" value="23.738649337137726" />
-      <entry key="M30" value="31.257112010282018" />
-      <entry key="H1" value="36.14139896740978" />
-      <entry key="H2" value="38.936347124157415" />
-      <entry key="H4" value="40.43286491896722" />
-      <entry key="D1" value="41.73375321026221" />
-      <entry key="W1" value="41.96183882780602" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000008272989394" />
+      <entry key="S5" value="1.0064068866039515" />
+      <entry key="S10" value="1.1351640814976074" />
+      <entry key="S30" value="2.217377847549172" />
+      <entry key="S60" value="3.5644887166980332" />
+      <entry key="M2" value="5.098069336469083" />
+      <entry key="M5" value="8.013597901839173" />
+      <entry key="M10" value="14.346594918073237" />
+      <entry key="M15" value="20.072321889848173" />
+      <entry key="M30" value="30.498441514573937" />
+      <entry key="H1" value="38.70847015319939" />
+      <entry key="H2" value="43.901532584344494" />
+      <entry key="H4" value="46.827805338038445" />
+      <entry key="D1" value="49.453320702868766" />
+      <entry key="W1" value="49.92145034330151" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7422618950094406" />
-      <entry key="MS500" value="0.982689677297159" />
-      <entry key="S2" value="1.503506899422343" />
-      <entry key="S5" value="2.237605749987585" />
-      <entry key="S10" value="2.8820815708649152" />
-      <entry key="S30" value="4.322393539751256" />
-      <entry key="S60" value="6.2296348305068685" />
-      <entry key="M2" value="10.076096972220439" />
-      <entry key="M5" value="21.561814538781693" />
-      <entry key="M10" value="34.75508370702695" />
-      <entry key="M15" value="42.449133376314066" />
-      <entry key="M30" value="53.0731305931476" />
-      <entry key="H1" value="59.88869767984845" />
-      <entry key="H2" value="63.765965650669266" />
-      <entry key="H4" value="65.8361397362354" />
-      <entry key="D1" value="67.63265001647224" />
-      <entry key="W1" value="67.94735450203017" />
+      <entry key="MS100" value="0.024013674707625193" />
+      <entry key="MS500" value="0.4743421575702269" />
+      <entry key="S2" value="0.8298953946912745" />
+      <entry key="S5" value="0.9356880939711287" />
+      <entry key="S10" value="1.1336048313963358" />
+      <entry key="S30" value="2.6232278107481646" />
+      <entry key="S60" value="4.55852159377395" />
+      <entry key="M2" value="6.927823653323548" />
+      <entry key="M5" value="12.905979931566723" />
+      <entry key="M10" value="24.820465563362806" />
+      <entry key="M15" value="34.65046988841853" />
+      <entry key="M30" value="51.64690988240143" />
+      <entry key="H1" value="64.58576912651165" />
+      <entry key="H2" value="72.63978989529454" />
+      <entry key="H4" value="77.14309588044117" />
+      <entry key="D1" value="81.1647159712762" />
+      <entry key="W1" value="81.88002494777695" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -321,6 +305,7 @@
     "Gradle.corejavaproject [:com.emexo.constructor.Employee.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.constructor.Student.main()].executor": "Debug",
     "Gradle.corejavaproject [:com.emexo.designpattern.composite.Client.main()].executor": "Run",
+    "Gradle.corejavaproject [:com.emexo.enum1.AccountMain.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.enum1.AccountTypeMain.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.enum1.Main.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.exception.ExceptionExample.main()].executor": "Run",
@@ -547,13 +532,13 @@
       <command value="gradle clean build" />
     </option>
   </component>
-  <component name="RunManager" selected="Application.EmployeeMain">
-    <configuration name="ArrayListExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.emexo.collection.list.ArrayListExample" />
+  <component name="RunManager" selected="Application.AccountMain">
+    <configuration name="AccountMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.emexo.enum1.AccountMain" />
       <module name="corejavaproject.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.emexo.collection.list.*" />
+          <option name="PATTERN" value="com.emexo.enum1.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -614,19 +599,19 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Application.AccountMain" />
       <item itemvalue="Application.EmployeeMain" />
       <item itemvalue="Application.MapExample" />
-      <item itemvalue="Application.ArrayListExample" />
       <item itemvalue="Application.Main" />
       <item itemvalue="Application.SetExample" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.AccountMain" />
         <item itemvalue="Application.EmployeeMain" />
         <item itemvalue="Application.MapExample" />
         <item itemvalue="Application.SetExample" />
         <item itemvalue="Application.Main" />
-        <item itemvalue="Application.ArrayListExample" />
       </list>
     </recent_temporary>
   </component>
@@ -891,7 +876,8 @@
     <MESSAGE value="method example" />
     <MESSAGE value="abstract class example" />
     <MESSAGE value="Encapsulation example" />
-    <option name="LAST_COMMIT_MESSAGE" value="Encapsulation example" />
+    <MESSAGE value="Reflection example" />
+    <option name="LAST_COMMIT_MESSAGE" value="Reflection example" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

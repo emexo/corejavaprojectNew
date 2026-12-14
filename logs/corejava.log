@@ -40,3 +40,5 @@
 2026-12-14 07:43:33,997 INFO c.e.r.EmployeeMain [main] field: empName
 2026-12-14 07:43:33,997 INFO c.e.r.EmployeeMain [main] method: getEmpId
 2026-12-14 07:43:33,997 INFO c.e.r.EmployeeMain [main] method: getEmpName
+2026-12-14 07:54:11,279 INFO c.e.e.AccountMain [main] Account Type: SAVINGS
+2026-12-14 07:54:43,463 INFO c.e.e.AccountMain [main] Account Type: Savings Account
