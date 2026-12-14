@@ -7,20 +7,21 @@ import java.util.*;
 @Log4j2
 public class MapExample {
     public static void main(String[] args) {
-        Map<String, String> map = new HashMap<>();
-        map.put("tamilnadu", "chennai"); // Entry
-        map.put("kerala", "trivandrum");
-        map.put("karnataka", "bengaluru");
-        map.put("karnataka", "bangalore");
-        map.put(null, "mumbai");
-        map.put(null, "kolkata");
+        Map<String, String> map = new TreeMap<>();
+        map.put("Karnataka", "Bangalore");
+        map.put("Tamilnadu", "Chennai");
+        map.put("Kerala", "Trivandram");
+        map.put("Karnataka", "Bengaluru");
 
-        map.get("tamilnadu");
+        log.info(map.size());
 
-       Set<Map.Entry<String, String>>  entrySet = map.entrySet();
+        map.forEach((k, v) -> log.info("Key:{} and value:{}",k, v));
 
-       for (Map.Entry<String, String> set: entrySet){
-           log.info("key:{} and value:{}", set.getKey(), set.getValue());
-       }
+       /* Set<Map.Entry<String, String>> entrySet = map.entrySet();
+
+        for (Map.Entry<String, String> entry: entrySet){
+            log.info("key:{} and value:{}", entry.getKey(), entry.getValue());
+        }*/
+
     }
 }

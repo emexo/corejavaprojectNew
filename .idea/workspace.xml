@@ -7,11 +7,26 @@
     <option name="selectedModelId" value="auto" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c39e1887-1991-4b5d-a548-61f701555dd6" name="Changes" comment="abstract class example">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/oops/encapsulation/Bank.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/oops/encapsulation/BankMain.java" afterDir="false" />
+    <list default="true" id="c39e1887-1991-4b5d-a548-61f701555dd6" name="Changes" comment="Encapsulation example">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/ArrayListExample.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/EmpNameComparator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/exception/InvalidAgeException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/refelection/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/refelection/EmployeeMain.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/corejava.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/corejava.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/array/Array.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/array/Array.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Employee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/collection/map/MapExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/map/MapExample.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/collection/set/SetExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/collection/set/SetExample.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/ExceptionExample.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/exception/ExceptionExample.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/ExceptionExample1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/ExceptionExample2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/FileNotFoundException.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/exception/InvalidInput.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/oops/inheritance/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/emexo/oops/inheritance/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -198,6 +213,65 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000000129548891" />
+      <entry key="MS500" value="1.0419307069621615" />
+      <entry key="S2" value="1.5231855549470295" />
+      <entry key="S5" value="2.249115950879447" />
+      <entry key="S10" value="2.8790204837852045" />
+      <entry key="S30" value="3.982135019087165" />
+      <entry key="S60" value="5.2274306429645145" />
+      <entry key="M2" value="7.310317489748128" />
+      <entry key="M5" value="12.016430500719842" />
+      <entry key="M10" value="16.40645278108072" />
+      <entry key="M15" value="18.75198143280737" />
+      <entry key="M30" value="21.843392634139487" />
+      <entry key="H1" value="23.763141899379956" />
+      <entry key="H2" value="24.83815725551179" />
+      <entry key="H4" value="25.40770940468394" />
+      <entry key="D1" value="25.899659840663553" />
+      <entry key="W1" value="25.98562527867061" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.973686954731463E-219" />
+      <entry key="MS500" value="1.9781886552274942E-44" />
+      <entry key="S2" value="1.4772930777056662E-11" />
+      <entry key="S5" value="6.695077611083845E-5" />
+      <entry key="S10" value="0.011461540582614036" />
+      <entry key="S30" value="0.3643870001988818" />
+      <entry key="S60" value="1.0390317473920312" />
+      <entry key="M2" value="2.8086000071708197" />
+      <entry key="M5" value="9.59618390370117" />
+      <entry key="M10" value="18.39682477734463" />
+      <entry key="M15" value="23.738649337137726" />
+      <entry key="M30" value="31.257112010282018" />
+      <entry key="H1" value="36.14139896740978" />
+      <entry key="H2" value="38.936347124157415" />
+      <entry key="H4" value="40.43286491896722" />
+      <entry key="D1" value="41.73375321026221" />
+      <entry key="W1" value="41.96183882780602" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.7422618950094406" />
+      <entry key="MS500" value="0.982689677297159" />
+      <entry key="S2" value="1.503506899422343" />
+      <entry key="S5" value="2.237605749987585" />
+      <entry key="S10" value="2.8820815708649152" />
+      <entry key="S30" value="4.322393539751256" />
+      <entry key="S60" value="6.2296348305068685" />
+      <entry key="M2" value="10.076096972220439" />
+      <entry key="M5" value="21.561814538781693" />
+      <entry key="M10" value="34.75508370702695" />
+      <entry key="M15" value="42.449133376314066" />
+      <entry key="M30" value="53.0731305931476" />
+      <entry key="H1" value="59.88869767984845" />
+      <entry key="H2" value="63.765965650669266" />
+      <entry key="H4" value="65.8361397362354" />
+      <entry key="D1" value="67.63265001647224" />
+      <entry key="W1" value="67.94735450203017" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -314,6 +388,7 @@
     "Gradle.corejavaproject [:com.emexo.operators.UnaryOperator.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.primitivedatatype.PrimitiveDataType.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.refelection.AccountMain.main()].executor": "Run",
+    "Gradle.corejavaproject [:com.emexo.refelection.EmployeeMain.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.refelection.LoanMain.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.refelection.Main.main()].executor": "Run",
     "Gradle.corejavaproject [:com.emexo.scanner.ScannerExample.main()].executor": "Run",
@@ -427,12 +502,18 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "copilot.chat.legacySessionMetadata.migrated": "true",
     "extract.method.default.visibility": "private",
     "git-widget-placeholder": "master",
     "jdk.selected.JAVA_MODULE": "21",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/Applications/Projects/CoreJavaRepo/corejavaproject/src/main/resources",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "/Applications/Projects/CoreJavaRepo/corejavaproject/module/src/Main.java",
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
@@ -466,13 +547,13 @@
       <command value="gradle clean build" />
     </option>
   </component>
-  <component name="RunManager" selected="Application.BankMain">
-    <configuration name="BankMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.emexo.oops.encapsulation.BankMain" />
+  <component name="RunManager" selected="Application.EmployeeMain">
+    <configuration name="ArrayListExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.emexo.collection.list.ArrayListExample" />
       <module name="corejavaproject.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.emexo.oops.encapsulation.*" />
+          <option name="PATTERN" value="com.emexo.collection.list.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -480,12 +561,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ConditionalStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.emexo.conditionalstatement.ConditionalStatement" />
+    <configuration name="EmployeeMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.emexo.refelection.EmployeeMain" />
       <module name="corejavaproject.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.emexo.conditionalstatement.*" />
+          <option name="PATTERN" value="com.emexo.refelection.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -493,12 +574,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="LoopingStatement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.emexo.loopingstatement.LoopingStatement" />
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.emexo.collection.list.Main" />
       <module name="corejavaproject.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.emexo.loopingstatement.*" />
+          <option name="PATTERN" value="com.emexo.collection.list.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -506,12 +587,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MutableString" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.emexo.string.MutableString" />
+    <configuration name="MapExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.emexo.collection.map.MapExample" />
       <module name="corejavaproject.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.emexo.string.*" />
+          <option name="PATTERN" value="com.emexo.collection.map.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -519,12 +600,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StringExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.emexo.string.StringExample" />
+    <configuration name="SetExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.emexo.collection.set.SetExample" />
       <module name="corejavaproject.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.emexo.string.*" />
+          <option name="PATTERN" value="com.emexo.collection.set.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -533,21 +614,28 @@
       </method>
     </configuration>
     <list>
-      <item itemvalue="Application.BankMain" />
-      <item itemvalue="Application.LoopingStatement" />
-      <item itemvalue="Application.ConditionalStatement" />
-      <item itemvalue="Application.MutableString" />
-      <item itemvalue="Application.StringExample" />
+      <item itemvalue="Application.EmployeeMain" />
+      <item itemvalue="Application.MapExample" />
+      <item itemvalue="Application.ArrayListExample" />
+      <item itemvalue="Application.Main" />
+      <item itemvalue="Application.SetExample" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.BankMain" />
-        <item itemvalue="Application.LoopingStatement" />
-        <item itemvalue="Application.ConditionalStatement" />
-        <item itemvalue="Application.MutableString" />
-        <item itemvalue="Application.StringExample" />
+        <item itemvalue="Application.EmployeeMain" />
+        <item itemvalue="Application.MapExample" />
+        <item itemvalue="Application.SetExample" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.ArrayListExample" />
       </list>
     </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="SvnConfiguration">
@@ -737,8 +825,19 @@
       <option name="project" value="LOCAL" />
       <updated>1792632760133</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="Encapsulation example">
+      <option name="closed" value="true" />
+      <created>1792804849157</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1792804849157</updated>
+    </task>
+    <option name="localTasksCounter" value="24" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="UnknownFeatures">
     <option featureType="dependencySupport" implementationName="java:org.springframework.security:spring-security-core" />
@@ -791,7 +890,8 @@
     <MESSAGE value="encapsulation class example" />
     <MESSAGE value="method example" />
     <MESSAGE value="abstract class example" />
-    <option name="LAST_COMMIT_MESSAGE" value="abstract class example" />
+    <MESSAGE value="Encapsulation example" />
+    <option name="LAST_COMMIT_MESSAGE" value="Encapsulation example" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -875,6 +975,11 @@
           <url>file://$PROJECT_DIR$/module/src/Main.java</url>
           <line>11</line>
           <option name="timeStamp" value="42" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/emexo/collection/list/Employee.java</url>
+          <line>7</line>
+          <option name="timeStamp" value="43" />
         </line-breakpoint>
         <breakpoint enabled="true" type="java-exception">
           <properties class="org.springframework.security.access.AccessDeniedException" package="org.springframework.security.access" />
