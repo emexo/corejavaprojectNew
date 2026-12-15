@@ -7,10 +7,45 @@
     <option name="selectedModelId" value="auto" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c39e1887-1991-4b5d-a548-61f701555dd6" name="Changes" comment="Reflection example">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/enum1/AccountMain.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/enum1/AccountType.java" afterDir="false" />
+    <list default="true" id="c39e1887-1991-4b5d-a548-61f701555dd6" name="Changes" comment="Enum example">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/runnable/OrderMain.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/runnable/OrderTask.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/logs/corejava.log" beforeDir="false" afterPath="$PROJECT_DIR$/logs/corejava.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/autamicvariable/Counter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/autamicvariable/ThreadsTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/autamicvariable/UpdateThread.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/blockingqueue/BlockingQueuePipeline.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/countdownlatch/CountDownLatchDemo.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/countdownlatch/Service.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/cyclicbarrier/CyclicBarrierExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/cyclicbarrier/Task.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/deadlock/DeadlockExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/executor/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/executor/Payment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/join/Payment.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/lambda/BankAccount.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/lambda/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/lambda/TicketExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/notify/OddEvenPrinter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/runnable/Ticket.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/runnable/TicketMain.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/semaphore/CarParking.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/synchronizedexample/Account.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/synchronizedexample/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/threadclass/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/threadclass/Order.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/yield/YieldExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread1/yield/YieldExample1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread2/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread2/Main1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread2/OrderTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread2/RunnableWithLambda.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread2/SynchronizedExample.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread2/ThreadSleep.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread2/Ticket.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread3/OrderMain.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/emexo/thread3/OrderTask.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -199,61 +234,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="5.752340194530004E-137" />
-      <entry key="MS500" value="5.648965371318933E-28" />
-      <entry key="S2" value="1.5416728638266785E-7" />
-      <entry key="S5" value="0.0018845279844575014" />
-      <entry key="S10" value="0.043623544662334604" />
-      <entry key="S30" value="0.44518712891786055" />
-      <entry key="S60" value="1.028479487066459" />
-      <entry key="M2" value="1.8554541693301978" />
-      <entry key="M5" value="4.913308637927875" />
-      <entry key="M10" value="10.499863950502258" />
-      <entry key="M15" value="14.605248563662697" />
-      <entry key="M30" value="21.171040452312134" />
-      <entry key="H1" value="25.89216109253194" />
-      <entry key="H2" value="28.746822170834648" />
-      <entry key="H4" value="30.319892749326858" />
-      <entry key="D1" value="31.71221014841194" />
-      <entry key="W1" value="31.95869223493915" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000167912819597" />
+      <entry key="S2" value="1.1138337291989973" />
+      <entry key="S5" value="1.4192840922204657" />
+      <entry key="S10" value="1.6475215008000708" />
+      <entry key="S30" value="1.866366474917664" />
+      <entry key="S60" value="1.9832890470797684" />
+      <entry key="M2" value="2.44555214009206" />
+      <entry key="M5" value="4.841509869541328" />
+      <entry key="M10" value="9.835059010449674" />
+      <entry key="M15" value="14.21966029991632" />
+      <entry key="M30" value="22.307415961323805" />
+      <entry key="H1" value="28.822942408771482" />
+      <entry key="H2" value="33.013135948421805" />
+      <entry key="H4" value="35.3972589937354" />
+      <entry key="D1" value="37.55011964156731" />
+      <entry key="W1" value="37.93532488043534" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000008272989394" />
-      <entry key="S5" value="1.0064068866039515" />
-      <entry key="S10" value="1.1351640814976074" />
-      <entry key="S30" value="2.217377847549172" />
-      <entry key="S60" value="3.5644887166980332" />
-      <entry key="M2" value="5.098069336469083" />
-      <entry key="M5" value="8.013597901839173" />
-      <entry key="M10" value="14.346594918073237" />
-      <entry key="M15" value="20.072321889848173" />
-      <entry key="M30" value="30.498441514573937" />
-      <entry key="H1" value="38.70847015319939" />
-      <entry key="H2" value="43.901532584344494" />
-      <entry key="H4" value="46.827805338038445" />
-      <entry key="D1" value="49.453320702868766" />
-      <entry key="W1" value="49.92145034330151" />
+      <entry key="MS100" value="2.8961114534556763E-54" />
+      <entry key="MS500" value="1.9640164702861713E-11" />
+      <entry key="S2" value="0.002704775665964361" />
+      <entry key="S5" value="0.1610500795418582" />
+      <entry key="S10" value="0.6799049001487493" />
+      <entry key="S30" value="1.8578766783371938" />
+      <entry key="S60" value="2.853960403683192" />
+      <entry key="M2" value="5.2108319790205995" />
+      <entry key="M5" value="11.62749344096103" />
+      <entry key="M10" value="19.85228571603853" />
+      <entry key="M15" value="26.62988074315938" />
+      <entry key="M30" value="39.65261535851847" />
+      <entry key="H1" value="50.7056992711678" />
+      <entry key="H2" value="58.04900018077736" />
+      <entry key="H4" value="62.30108372765106" />
+      <entry key="D1" value="66.18369743567443" />
+      <entry key="W1" value="66.88254429819197" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.024013674707625193" />
-      <entry key="MS500" value="0.4743421575702269" />
-      <entry key="S2" value="0.8298953946912745" />
-      <entry key="S5" value="0.9356880939711287" />
-      <entry key="S10" value="1.1336048313963358" />
-      <entry key="S30" value="2.6232278107481646" />
-      <entry key="S60" value="4.55852159377395" />
-      <entry key="M2" value="6.927823653323548" />
-      <entry key="M5" value="12.905979931566723" />
-      <entry key="M10" value="24.820465563362806" />
-      <entry key="M15" value="34.65046988841853" />
-      <entry key="M30" value="51.64690988240143" />
-      <entry key="H1" value="64.58576912651165" />
-      <entry key="H2" value="72.63978989529454" />
-      <entry key="H4" value="77.14309588044117" />
-      <entry key="D1" value="81.1647159712762" />
-      <entry key="W1" value="81.88002494777695" />
+      <entry key="MS100" value="5.845607056450528E-9" />
+      <entry key="MS500" value="0.022651750937062714" />
+      <entry key="S2" value="0.48603650416305527" />
+      <entry key="S5" value="1.1967503624891778" />
+      <entry key="S10" value="2.0482161008938617" />
+      <entry key="S30" value="3.578788442867187" />
+      <entry key="S60" value="4.746123926163949" />
+      <entry key="M2" value="7.591830621652275" />
+      <entry key="M5" value="16.423104006995718" />
+      <entry key="M10" value="29.648800148116234" />
+      <entry key="M15" value="40.81392722976834" />
+      <entry key="M30" value="61.93199951715478" />
+      <entry key="H1" value="79.51012127863245" />
+      <entry key="H2" value="91.05135703759058" />
+      <entry key="H4" value="97.69251051890896" />
+      <entry key="D1" value="103.73277742476745" />
+      <entry key="W1" value="104.81771891484397" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -268,244 +303,244 @@
     <option name="showLibraryContents" value="true" />
     <option name="showMembers" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.PassengerManager.executor": "Run",
-    "Application.SpringJwtAuthExampleApplication.executor": "Run",
-    "Gradle.Build corejavaproject.executor": "Run",
-    "Gradle.Download Sources.executor": "Run",
-    "Gradle.EurekaClient [:com.myspringboot.eureka.EurekaClientApplication.main()].executor": "Run",
-    "Gradle.EurekaClientTwo [:com.myspringboot.eureka.EurekaClientTwoApplication.main()].executor": "Run",
-    "Gradle.EurekaServer [:com.myspringboot.eureka.EurekaServerApplication.main()].executor": "Run",
-    "Gradle.SpringConfigClient [:com.springconfigclient.SpringConfigClientApplication.main()].executor": "Run",
-    "Gradle.SpringConfigServer [:com.springconfigserver.SpringConfigServerApplication.main()].executor": "Run",
-    "Gradle.bankingmanagementapi [:com.bankingmanagement.BankingManagement.main()].executor": "Run",
-    "Gradle.corejavaproject [:InstantMainMethod.main()].executor": "Run",
-    "Gradle.corejavaproject [:StringTemplate.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.array.Array.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.assocication.composition.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.autoboxingandunboxing.Autoboxing.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.list.AccountMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.list.ArrayListExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.list.ArrayListExample2.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.list.LinkedListExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.list.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.list.ProductMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.map.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.map.MapExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.queue.QueueExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.set.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.collection.set.SetExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.concurrentcollection.CopyOnWriteArrayListExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.conditionalstatement.ConditionalStatement.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.conditionalstatement.RegulatoryReport.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.conditionalstatement.SwitchCase.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.constructor.Account.main()].executor": "Debug",
-    "Gradle.corejavaproject [:com.emexo.constructor.Bank.main()].executor": "Debug",
-    "Gradle.corejavaproject [:com.emexo.constructor.Employee.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.constructor.Student.main()].executor": "Debug",
-    "Gradle.corejavaproject [:com.emexo.designpattern.composite.Client.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.enum1.AccountMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.enum1.AccountTypeMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.enum1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.exception.ExceptionExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.exception.ExceptionExample1.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.exception.ExceptionExample2.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.exception.ExceptionHandling.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.generics.GenericMethod.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.generics.WildCard.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.iostream.ByteStream.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.iostream.CharacterStream.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.iostream.bufferedstream.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.iostream.bytestream.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.iostream.characterstream.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java10.LocalVariable.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java11.ConvertToArray.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java11.OptionalExample.main()].executor": "Debug",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java11.ReadFile.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java11.StringIsBlank.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java11.StringLines.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java11.StringRepeat.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java11.StringTrim.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java12.CompactNumber.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java12.FileCompare.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java12.StringIndent.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java12.StringTransform.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java12.SwitchExpression.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java12.TeeingExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java12.TeeingExample1.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java13.TestBlock.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java14.TestMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java21.BankingVirtualThreadExecutor.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java21.StringTemplate.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java22.GathererExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java22.RunningSumExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java22.StructuredConcurrencyExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java22.SuperStatement.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java22.VirtualThreadScopedValue.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java8.datetime.TestMain.main()].executor": "Debug",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java8.lambda.AdditionMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java8.lambda.PrintMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java8.lambda1.PrintMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java8.stream.StudentMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java9.ImmutableCollection.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java9.TakeAndDropWhile.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.javafeatures.java9.TakeWhileAndDropWhile.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.jdbc.DBConnection.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.jdbc.JDBCMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.jdbc.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.loopingstatement.LoopingStatement.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.loopingstatement.LoopingStatementExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.loopingstatement.NestedForLoop.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.method.Account.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.method.DBConnection.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.method.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.abstract1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.association.compisition.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.composition.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.composition1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.encapsulation.BankMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.encapsulation.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.inheritance.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.interface1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.interface2.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.oops.polymorphism.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.operators.UnaryOperator.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.primitivedatatype.PrimitiveDataType.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.refelection.AccountMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.refelection.EmployeeMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.refelection.LoanMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.refelection.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.scanner.ScannerExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.serialization.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.serialization.ProductMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.serialization.TestMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.stream.bytestream.ByteStreamExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.string.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.string.MutableString.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.string.StringComparision.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.string.StringExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.automicvariable.ThreadsTest.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.blockingqueue.ProducerConsumerExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.cyclicbarrier.CyclicBarrierExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.forkjoin.AvailableProcessor.main()].executor": "Debug",
-    "Gradle.corejavaproject [:com.emexo.thread.livelock.HostageRescueLivelock.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.readwritelock.ReadWriteExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.reentrantlock.ReentrantExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.starvation.StarvationExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.threadlocalvariable.LambdaExpression.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.threadlocalvariable.TestMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread.volatile1.VolatileMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.Main1.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.RunnableMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.RunnableWithLambda.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.SynchronizedExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.ThreadJoin.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.TicketMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.autamicvariable.ThreadsTest.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.blockingqueue.BlockingQueuePipeline.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.countdownlatch.CountDownLatchDemo.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.countdownlatch.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.cyclicbarrier.CyclicBarrierExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.cyclicbarrier.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.deadlock.DeadlockExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.executor.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.executor.OrderMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.lambda.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.lambda.TicketExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.notify.OddEvenPrinter.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.runnable.OrderMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.runnable.TicketMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.runnable.WithLambda.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.semaphore.CarParking.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.semaphore.SemaphoreExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.synchronized1.SynchronizedExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.synchronizedexample.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.threadclass.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.vilatile1.StudentMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.yield.YieldExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread1.yield.YieldExample1.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread2.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread2.Main1.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread2.OrderMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread2.PaymentMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread2.RunnableWithLambda.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread2.SynchronizedExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread2.ThreadSleep.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread2.TicketMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread3.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread3.Main1.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread3.OrderMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread3.OrderTaskWithRunnable.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.thread3.ThreadJoin.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.variable.instancevariable.Employee.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.variable.staticvariable.Account.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.variable.staticvariable.Bank.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.variable1.Account.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.variable1.Employee.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.emexo.variable1.Student.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.collection.list.ArrayListExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.collection.list.ProductMain.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.conditionalstatement.ConditionalStatement.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.constructor.Employee.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.enum1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.exception.ExceptionHandling.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.iostream.ByteStreamExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.javafeatures.java8.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.loopingstatement.LoopingStament.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.method.Employee.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.multithreading.join.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.multithreading.lambda.RunnableWithLambda.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.multithreading.runnable.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.multithreading.threadclass.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.oops.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.oops.abstract1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.oops.abstract2.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.oops.inheritance.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.oops.inheritance1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.oops.interface1.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.reflection.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.serialization.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.string.MutableString.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.string.StringComparison.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.string.StringCreation.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.thread.ThreadExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.thread.join.ThreadJoinExample.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.thread.runnable.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.thread.runnablewithlambda.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.thread.threadclass.Main.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.variable.instancevariable.Employee.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.variable.staticvariable.Account.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.variable1.Account.main()].executor": "Run",
-    "Gradle.corejavaproject [:com.javaproject.variable1.Student.main()].executor": "Run",
-    "Gradle.springcoreproject [:com.emexo.annotation.componentscan.TestMain.main()].executor": "Run",
-    "Gradle.springcoreproject [:com.emexo.annotation.propertyfile.Main.main()].executor": "Run",
-    "Gradle.springcoreproject [:com.emexo.aop.main.TestMain.main()].executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.OpenProjectViewOnStart": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "copilot.chat.legacySessionMetadata.migrated": "true",
-    "extract.method.default.visibility": "private",
-    "git-widget-placeholder": "master",
-    "jdk.selected.JAVA_MODULE": "21",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Applications/Projects/CoreJavaRepo/corejavaproject/src/main/resources",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "/Applications/Projects/CoreJavaRepo/corejavaproject/module/src/Main.java",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.3908046",
-    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.PassengerManager.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SpringJwtAuthExampleApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Build corejavaproject.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.Download Sources.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.EurekaClient [:com.myspringboot.eureka.EurekaClientApplication.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.EurekaClientTwo [:com.myspringboot.eureka.EurekaClientTwoApplication.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.EurekaServer [:com.myspringboot.eureka.EurekaServerApplication.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SpringConfigClient [:com.springconfigclient.SpringConfigClientApplication.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.SpringConfigServer [:com.springconfigserver.SpringConfigServerApplication.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.bankingmanagementapi [:com.bankingmanagement.BankingManagement.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:InstantMainMethod.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:StringTemplate.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.array.Array.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.assocication.composition.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.autoboxingandunboxing.Autoboxing.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.list.AccountMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.list.ArrayListExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.list.ArrayListExample2.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.list.LinkedListExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.list.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.list.ProductMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.map.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.map.MapExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.queue.QueueExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.set.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.collection.set.SetExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.concurrentcollection.CopyOnWriteArrayListExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.conditionalstatement.ConditionalStatement.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.conditionalstatement.RegulatoryReport.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.conditionalstatement.SwitchCase.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.constructor.Account.main()].executor&quot;: &quot;Debug&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.constructor.Bank.main()].executor&quot;: &quot;Debug&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.constructor.Employee.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.constructor.Student.main()].executor&quot;: &quot;Debug&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.designpattern.composite.Client.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.enum1.AccountMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.enum1.AccountTypeMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.enum1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.exception.ExceptionExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.exception.ExceptionExample1.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.exception.ExceptionExample2.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.exception.ExceptionHandling.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.generics.GenericMethod.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.generics.WildCard.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.iostream.ByteStream.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.iostream.CharacterStream.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.iostream.bufferedstream.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.iostream.bytestream.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.iostream.characterstream.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java10.LocalVariable.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java11.ConvertToArray.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java11.OptionalExample.main()].executor&quot;: &quot;Debug&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java11.ReadFile.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java11.StringIsBlank.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java11.StringLines.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java11.StringRepeat.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java11.StringTrim.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java12.CompactNumber.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java12.FileCompare.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java12.StringIndent.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java12.StringTransform.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java12.SwitchExpression.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java12.TeeingExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java12.TeeingExample1.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java13.TestBlock.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java14.TestMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java21.BankingVirtualThreadExecutor.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java21.StringTemplate.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java22.GathererExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java22.RunningSumExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java22.StructuredConcurrencyExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java22.SuperStatement.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java22.VirtualThreadScopedValue.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java8.datetime.TestMain.main()].executor&quot;: &quot;Debug&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java8.lambda.AdditionMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java8.lambda.PrintMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java8.lambda1.PrintMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java8.stream.StudentMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java9.ImmutableCollection.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java9.TakeAndDropWhile.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.javafeatures.java9.TakeWhileAndDropWhile.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.jdbc.DBConnection.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.jdbc.JDBCMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.jdbc.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.loopingstatement.LoopingStatement.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.loopingstatement.LoopingStatementExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.loopingstatement.NestedForLoop.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.method.Account.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.method.DBConnection.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.method.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.abstract1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.association.compisition.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.composition.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.composition1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.encapsulation.BankMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.encapsulation.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.inheritance.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.interface1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.interface2.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.oops.polymorphism.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.operators.UnaryOperator.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.primitivedatatype.PrimitiveDataType.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.refelection.AccountMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.refelection.EmployeeMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.refelection.LoanMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.refelection.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.scanner.ScannerExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.serialization.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.serialization.ProductMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.serialization.TestMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.stream.bytestream.ByteStreamExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.string.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.string.MutableString.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.string.StringComparision.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.string.StringExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.automicvariable.ThreadsTest.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.blockingqueue.ProducerConsumerExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.cyclicbarrier.CyclicBarrierExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.forkjoin.AvailableProcessor.main()].executor&quot;: &quot;Debug&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.livelock.HostageRescueLivelock.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.readwritelock.ReadWriteExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.reentrantlock.ReentrantExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.starvation.StarvationExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.threadlocalvariable.LambdaExpression.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.threadlocalvariable.TestMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread.volatile1.VolatileMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.Main1.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.RunnableMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.RunnableWithLambda.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.SynchronizedExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.ThreadJoin.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.TicketMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.autamicvariable.ThreadsTest.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.blockingqueue.BlockingQueuePipeline.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.countdownlatch.CountDownLatchDemo.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.countdownlatch.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.cyclicbarrier.CyclicBarrierExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.cyclicbarrier.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.deadlock.DeadlockExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.executor.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.executor.OrderMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.lambda.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.lambda.TicketExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.notify.OddEvenPrinter.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.runnable.OrderMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.runnable.TicketMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.runnable.WithLambda.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.semaphore.CarParking.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.semaphore.SemaphoreExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.synchronized1.SynchronizedExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.synchronizedexample.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.threadclass.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.vilatile1.StudentMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.yield.YieldExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread1.yield.YieldExample1.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread2.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread2.Main1.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread2.OrderMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread2.PaymentMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread2.RunnableWithLambda.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread2.SynchronizedExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread2.ThreadSleep.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread2.TicketMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread3.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread3.Main1.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread3.OrderMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread3.OrderTaskWithRunnable.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.thread3.ThreadJoin.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.variable.instancevariable.Employee.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.variable.staticvariable.Account.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.variable.staticvariable.Bank.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.variable1.Account.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.variable1.Employee.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.emexo.variable1.Student.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.collection.list.ArrayListExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.collection.list.ProductMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.conditionalstatement.ConditionalStatement.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.constructor.Employee.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.enum1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.exception.ExceptionHandling.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.iostream.ByteStreamExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.javafeatures.java8.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.loopingstatement.LoopingStament.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.method.Employee.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.multithreading.join.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.multithreading.lambda.RunnableWithLambda.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.multithreading.runnable.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.multithreading.threadclass.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.oops.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.oops.abstract1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.oops.abstract2.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.oops.inheritance.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.oops.inheritance1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.oops.interface1.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.reflection.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.serialization.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.string.MutableString.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.string.StringComparison.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.string.StringCreation.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.thread.ThreadExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.thread.join.ThreadJoinExample.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.thread.runnable.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.thread.runnablewithlambda.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.thread.threadclass.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.variable.instancevariable.Employee.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.variable.staticvariable.Account.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.variable1.Account.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.corejavaproject [:com.javaproject.variable1.Student.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.springcoreproject [:com.emexo.annotation.componentscan.TestMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.springcoreproject [:com.emexo.annotation.propertyfile.Main.main()].executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.springcoreproject [:com.emexo.aop.main.TestMain.main()].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;extract.method.default.visibility&quot;: &quot;private&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;jdk.selected.JAVA_MODULE&quot;: &quot;21&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Applications/Projects/CoreJavaRepo/corejavaproject/src/main/resources&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;/Applications/Projects/CoreJavaRepo/corejavaproject/module/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.3908046&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/main/resources" />
@@ -532,7 +567,7 @@
       <command value="gradle clean build" />
     </option>
   </component>
-  <component name="RunManager" selected="Application.AccountMain">
+  <component name="RunManager" selected="Application.OrderMain">
     <configuration name="AccountMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.emexo.enum1.AccountMain" />
       <module name="corejavaproject.main" />
@@ -559,12 +594,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.emexo.collection.list.Main" />
+    <configuration name="MapExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.emexo.collection.map.MapExample" />
       <module name="corejavaproject.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.emexo.collection.list.*" />
+          <option name="PATTERN" value="com.emexo.collection.map.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -572,12 +607,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MapExample" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.emexo.collection.map.MapExample" />
+    <configuration name="OrderMain" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.emexo.thread1.runnable.OrderMain" />
       <module name="corejavaproject.main" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.emexo.collection.map.*" />
+          <option name="PATTERN" value="com.emexo.thread1.runnable.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -599,19 +634,19 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Application.OrderMain" />
       <item itemvalue="Application.AccountMain" />
       <item itemvalue="Application.EmployeeMain" />
       <item itemvalue="Application.MapExample" />
-      <item itemvalue="Application.Main" />
       <item itemvalue="Application.SetExample" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.OrderMain" />
         <item itemvalue="Application.AccountMain" />
         <item itemvalue="Application.EmployeeMain" />
         <item itemvalue="Application.MapExample" />
         <item itemvalue="Application.SetExample" />
-        <item itemvalue="Application.Main" />
       </list>
     </recent_temporary>
   </component>
@@ -877,7 +912,8 @@
     <MESSAGE value="abstract class example" />
     <MESSAGE value="Encapsulation example" />
     <MESSAGE value="Reflection example" />
-    <option name="LAST_COMMIT_MESSAGE" value="Reflection example" />
+    <MESSAGE value="Enum example" />
+    <option name="LAST_COMMIT_MESSAGE" value="Enum example" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -974,7 +1010,7 @@
         <line-breakpoint enabled="true" type="java-method">
           <url>file://$PROJECT_DIR$/src/main/java/com/emexo/thread/threadlocalvariable/TestMain.java</url>
           <line>4</line>
-          <properties class="com.emexo.thread.threadlocalvariable.TestMain">
+          <properties class="com.emexo.thread.threadlocalvariable.TestMain" method="main">
             <option name="EMULATED" value="true" />
             <option name="WATCH_EXIT" value="false" />
           </properties>

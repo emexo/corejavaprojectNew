@@ -1,44 +1,28 @@
-2026-12-14 07:25:12,560 INFO c.e.r.EmployeeMain [main] Employee ID: 123
-2026-12-14 07:32:15,258 INFO c.e.r.EmployeeMain [main] Employee ID: 123
-2026-12-14 07:32:15,264 INFO c.e.r.EmployeeMain [main] Employee Name: John Doe
-2026-12-14 07:32:30,677 INFO c.e.r.EmployeeMain [main] Employee ID: 123
-2026-12-14 07:32:30,681 INFO c.e.r.EmployeeMain [main] Employee Name: John Doe
-2026-12-14 07:37:33,608 INFO c.e.r.EmployeeMain [main] Employee ID: 123
-2026-12-14 07:37:33,612 INFO c.e.r.EmployeeMain [main] Employee Name: John Doe
-2026-12-14 07:37:33,614 INFO c.e.r.EmployeeMain [main] Employee Name: public method:  firstname and lastName: John Doe:Smith
-2026-12-14 07:39:54,550 INFO c.e.r.EmployeeMain [main] Employee ID: 123
-2026-12-14 07:39:54,554 INFO c.e.r.EmployeeMain [main] Employee Name: John Doe
-2026-12-14 07:39:54,555 INFO c.e.r.EmployeeMain [main] Employee Name: public method:  firstname and lastName: John Doe:Smith
-2026-12-14 07:39:54,556 INFO c.e.r.EmployeeMain [main] field: empId
-2026-12-14 07:39:54,556 INFO c.e.r.EmployeeMain [main] field: empName
-2026-12-14 07:41:29,962 INFO c.e.r.EmployeeMain [main] Employee ID: 123
-2026-12-14 07:41:29,965 INFO c.e.r.EmployeeMain [main] Employee Name: John Doe
-2026-12-14 07:41:29,966 INFO c.e.r.EmployeeMain [main] Employee Name: public method:  firstname and lastName: John Doe:Smith
-2026-12-14 07:41:29,967 INFO c.e.r.EmployeeMain [main] field: empId
-2026-12-14 07:41:29,967 INFO c.e.r.EmployeeMain [main] field: empName
-2026-12-14 07:41:29,967 INFO c.e.r.EmployeeMain [main] method: getEmpId
-2026-12-14 07:41:29,967 INFO c.e.r.EmployeeMain [main] method: getEmpName
-2026-12-14 07:41:53,519 INFO c.e.r.EmployeeMain [main] Employee ID: 123
-2026-12-14 07:41:53,522 INFO c.e.r.EmployeeMain [main] Employee Name: John Doe
-2026-12-14 07:41:53,524 INFO c.e.r.EmployeeMain [main] Employee Name: public method:  firstname and lastName: John Doe:Smith
-2026-12-14 07:41:53,525 INFO c.e.r.EmployeeMain [main] field: empId
-2026-12-14 07:41:53,525 INFO c.e.r.EmployeeMain [main] field: empName
-2026-12-14 07:41:53,525 INFO c.e.r.EmployeeMain [main] method: getEmpName
-2026-12-14 07:41:53,525 INFO c.e.r.EmployeeMain [main] method: equals
-2026-12-14 07:41:53,526 INFO c.e.r.EmployeeMain [main] method: toString
-2026-12-14 07:41:53,526 INFO c.e.r.EmployeeMain [main] method: hashCode
-2026-12-14 07:41:53,526 INFO c.e.r.EmployeeMain [main] method: getClass
-2026-12-14 07:41:53,526 INFO c.e.r.EmployeeMain [main] method: notify
-2026-12-14 07:41:53,527 INFO c.e.r.EmployeeMain [main] method: notifyAll
-2026-12-14 07:41:53,527 INFO c.e.r.EmployeeMain [main] method: wait
-2026-12-14 07:41:53,527 INFO c.e.r.EmployeeMain [main] method: wait
-2026-12-14 07:41:53,527 INFO c.e.r.EmployeeMain [main] method: wait
-2026-12-14 07:43:33,987 INFO c.e.r.EmployeeMain [main] Employee ID: 123
-2026-12-14 07:43:33,993 INFO c.e.r.EmployeeMain [main] Employee Name: John Doe
-2026-12-14 07:43:33,995 INFO c.e.r.EmployeeMain [main] Employee Name: public method:  firstname and lastName: John Doe:Smith
-2026-12-14 07:43:33,996 INFO c.e.r.EmployeeMain [main] field: empId
-2026-12-14 07:43:33,997 INFO c.e.r.EmployeeMain [main] field: empName
-2026-12-14 07:43:33,997 INFO c.e.r.EmployeeMain [main] method: getEmpId
-2026-12-14 07:43:33,997 INFO c.e.r.EmployeeMain [main] method: getEmpName
-2026-12-14 07:54:11,279 INFO c.e.e.AccountMain [main] Account Type: SAVINGS
-2026-12-14 07:54:43,463 INFO c.e.e.AccountMain [main] Account Type: Savings Account
+2026-12-15 07:45:12,585 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main
+2026-12-15 07:46:10,195 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main
+2026-12-15 07:46:10,201 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0
+2026-12-15 07:46:26,718 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main
+2026-12-15 07:46:26,723 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0
+2026-12-15 07:46:26,723 INFO c.e.t.r.OrderTask [Thread-1] OrderTask is running in thread: Thread-1
+2026-12-15 07:48:24,717 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main started
+2026-12-15 07:48:24,721 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main ended
+2026-12-15 07:48:24,721 INFO c.e.t.r.OrderTask [Thread-1] OrderTask is running in thread: Thread-1 started
+2026-12-15 07:48:24,721 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0 started
+2026-12-15 07:49:52,463 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main started
+2026-12-15 07:49:52,467 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main ended
+2026-12-15 07:49:52,467 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0 started
+2026-12-15 07:49:52,467 INFO c.e.t.r.OrderTask [Thread-1] OrderTask is running in thread: Thread-1 started
+2026-12-15 07:50:01,474 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0 ended
+2026-12-15 07:50:01,474 INFO c.e.t.r.OrderTask [Thread-1] OrderTask is running in thread: Thread-1 ended
+2026-12-15 07:50:53,699 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main started
+2026-12-15 07:50:53,703 INFO c.e.t.r.OrderTask [OrderTask-1] OrderTask is running in thread: OrderTask-1 started
+2026-12-15 07:50:53,703 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main ended
+2026-12-15 07:50:53,703 INFO c.e.t.r.OrderTask [OrderTask-2] OrderTask is running in thread: OrderTask-2 started
+2026-12-15 07:51:02,709 INFO c.e.t.r.OrderTask [OrderTask-1] OrderTask is running in thread: OrderTask-1 ended
+2026-12-15 07:51:02,709 INFO c.e.t.r.OrderTask [OrderTask-2] OrderTask is running in thread: OrderTask-2 ended
+2026-12-15 07:52:12,966 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main started
+2026-12-15 07:52:12,973 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main ended
+2026-12-15 07:52:12,973 INFO c.e.t.r.OrderTask [OrderTask-2] OrderTask is running in thread: OrderTask-2 started
+2026-12-15 07:52:12,973 INFO c.e.t.r.OrderTask [OrderTask-1] OrderTask is running in thread: OrderTask-1 started
+2026-12-15 07:52:21,979 INFO c.e.t.r.OrderTask [OrderTask-2] OrderTask is running in thread: OrderTask-2 ended
+2026-12-15 07:52:21,979 INFO c.e.t.r.OrderTask [OrderTask-1] OrderTask is running in thread: OrderTask-1 ended
