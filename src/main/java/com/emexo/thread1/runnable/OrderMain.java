@@ -1,6 +1,5 @@
 package com.emexo.thread1.runnable;
 
-import lombok.extern.java.Log;
 import lombok.extern.log4j.Log4j2;
 
 @Log4j2

@@ -1,28 +1,26 @@
-2026-12-15 07:45:12,585 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main
-2026-12-15 07:46:10,195 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main
-2026-12-15 07:46:10,201 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0
-2026-12-15 07:46:26,718 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main
-2026-12-15 07:46:26,723 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0
-2026-12-15 07:46:26,723 INFO c.e.t.r.OrderTask [Thread-1] OrderTask is running in thread: Thread-1
-2026-12-15 07:48:24,717 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main started
-2026-12-15 07:48:24,721 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main ended
-2026-12-15 07:48:24,721 INFO c.e.t.r.OrderTask [Thread-1] OrderTask is running in thread: Thread-1 started
-2026-12-15 07:48:24,721 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0 started
-2026-12-15 07:49:52,463 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main started
-2026-12-15 07:49:52,467 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main ended
-2026-12-15 07:49:52,467 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0 started
-2026-12-15 07:49:52,467 INFO c.e.t.r.OrderTask [Thread-1] OrderTask is running in thread: Thread-1 started
-2026-12-15 07:50:01,474 INFO c.e.t.r.OrderTask [Thread-0] OrderTask is running in thread: Thread-0 ended
-2026-12-15 07:50:01,474 INFO c.e.t.r.OrderTask [Thread-1] OrderTask is running in thread: Thread-1 ended
-2026-12-15 07:50:53,699 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main started
-2026-12-15 07:50:53,703 INFO c.e.t.r.OrderTask [OrderTask-1] OrderTask is running in thread: OrderTask-1 started
-2026-12-15 07:50:53,703 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main ended
-2026-12-15 07:50:53,703 INFO c.e.t.r.OrderTask [OrderTask-2] OrderTask is running in thread: OrderTask-2 started
-2026-12-15 07:51:02,709 INFO c.e.t.r.OrderTask [OrderTask-1] OrderTask is running in thread: OrderTask-1 ended
-2026-12-15 07:51:02,709 INFO c.e.t.r.OrderTask [OrderTask-2] OrderTask is running in thread: OrderTask-2 ended
-2026-12-15 07:52:12,966 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main started
-2026-12-15 07:52:12,973 INFO c.e.t.r.OrderMain [main] OrderMain is running in thread: main ended
-2026-12-15 07:52:12,973 INFO c.e.t.r.OrderTask [OrderTask-2] OrderTask is running in thread: OrderTask-2 started
-2026-12-15 07:52:12,973 INFO c.e.t.r.OrderTask [OrderTask-1] OrderTask is running in thread: OrderTask-1 started
-2026-12-15 07:52:21,979 INFO c.e.t.r.OrderTask [OrderTask-2] OrderTask is running in thread: OrderTask-2 ended
-2026-12-15 07:52:21,979 INFO c.e.t.r.OrderTask [OrderTask-1] OrderTask is running in thread: OrderTask-1 ended
+2026-12-17 07:21:56,528 INFO c.e.t.t.TicketTask [Thread-0] TicketTask started for ticketId: 1
+2026-12-17 07:21:56,528 INFO c.e.t.t.TicketTask [Thread-1] TicketTask started for ticketId: 2
+2026-12-17 07:21:56,528 INFO c.e.t.t.TicketTask [Thread-2] TicketTask started for ticketId: 3
+2026-12-17 07:21:57,539 INFO c.e.t.t.TicketTask [Thread-2] TicketTask completed for ticketId: 3
+2026-12-17 07:21:57,539 INFO c.e.t.t.TicketTask [Thread-1] TicketTask completed for ticketId: 2
+2026-12-17 07:21:57,541 INFO c.e.t.t.TicketTask [Thread-0] TicketTask completed for ticketId: 1
+2026-12-17 07:31:12,790 INFO c.e.t.j.ThreadJoinExample [Thread-0] Thread started
+2026-12-17 07:31:12,790 INFO c.e.t.j.ThreadJoinExample [Thread-1] Thread started
+2026-12-17 07:31:14,796 INFO c.e.t.j.ThreadJoinExample [Thread-1] Thread ended
+2026-12-17 07:31:14,800 INFO c.e.t.j.ThreadJoinExample [Thread-0] Thread ended
+2026-12-17 07:32:48,454 INFO c.e.t.j.ThreadJoinExample [Thread-0] Thread started
+2026-12-17 07:32:50,462 INFO c.e.t.j.ThreadJoinExample [Thread-0] Thread ended
+2026-12-17 07:32:50,464 INFO c.e.t.j.ThreadJoinExample [Thread-1] Thread started
+2026-12-17 07:32:52,468 INFO c.e.t.j.ThreadJoinExample [Thread-1] Thread ended
+2026-12-17 07:51:26,340 INFO c.e.t.s.OrderMain [Thread-1] Thread 2 is trying to save order
+2026-12-17 07:51:26,340 INFO c.e.t.s.OrderMain [Thread-0] Thread 1 is trying to save order
+2026-12-17 07:51:26,340 INFO c.e.t.s.OrderMain [Thread-2] Thread 3 is trying to save order
+2026-12-17 07:51:32,351 INFO c.e.t.s.OrderMain [Thread-0] Thread 1 has finished saving order
+2026-12-17 07:51:32,351 INFO c.e.t.s.OrderMain [Thread-1] Thread 2 has finished saving order
+2026-12-17 07:51:32,351 INFO c.e.t.s.OrderMain [Thread-2] Thread 3 has finished saving order
+2026-12-17 07:52:20,291 INFO c.e.t.s.OrderMain [Thread-2] Thread 3 is trying to save order
+2026-12-17 07:52:20,291 INFO c.e.t.s.OrderMain [Thread-0] Thread 1 is trying to save order
+2026-12-17 07:52:20,291 INFO c.e.t.s.OrderMain [Thread-1] Thread 2 is trying to save order
+2026-12-17 07:52:26,298 INFO c.e.t.s.OrderMain [Thread-2] Thread 3 has finished saving order
+2026-12-17 07:52:26,303 INFO c.e.t.s.OrderMain [Thread-0] Thread 1 has finished saving order
+2026-12-17 07:52:26,304 INFO c.e.t.s.OrderMain [Thread-1] Thread 2 has finished saving order
