@@ -1,26 +1,27 @@
-2026-12-17 07:21:56,528 INFO c.e.t.t.TicketTask [Thread-0] TicketTask started for ticketId: 1
-2026-12-17 07:21:56,528 INFO c.e.t.t.TicketTask [Thread-1] TicketTask started for ticketId: 2
-2026-12-17 07:21:56,528 INFO c.e.t.t.TicketTask [Thread-2] TicketTask started for ticketId: 3
-2026-12-17 07:21:57,539 INFO c.e.t.t.TicketTask [Thread-2] TicketTask completed for ticketId: 3
-2026-12-17 07:21:57,539 INFO c.e.t.t.TicketTask [Thread-1] TicketTask completed for ticketId: 2
-2026-12-17 07:21:57,541 INFO c.e.t.t.TicketTask [Thread-0] TicketTask completed for ticketId: 1
-2026-12-17 07:31:12,790 INFO c.e.t.j.ThreadJoinExample [Thread-0] Thread started
-2026-12-17 07:31:12,790 INFO c.e.t.j.ThreadJoinExample [Thread-1] Thread started
-2026-12-17 07:31:14,796 INFO c.e.t.j.ThreadJoinExample [Thread-1] Thread ended
-2026-12-17 07:31:14,800 INFO c.e.t.j.ThreadJoinExample [Thread-0] Thread ended
-2026-12-17 07:32:48,454 INFO c.e.t.j.ThreadJoinExample [Thread-0] Thread started
-2026-12-17 07:32:50,462 INFO c.e.t.j.ThreadJoinExample [Thread-0] Thread ended
-2026-12-17 07:32:50,464 INFO c.e.t.j.ThreadJoinExample [Thread-1] Thread started
-2026-12-17 07:32:52,468 INFO c.e.t.j.ThreadJoinExample [Thread-1] Thread ended
-2026-12-17 07:51:26,340 INFO c.e.t.s.OrderMain [Thread-1] Thread 2 is trying to save order
-2026-12-17 07:51:26,340 INFO c.e.t.s.OrderMain [Thread-0] Thread 1 is trying to save order
-2026-12-17 07:51:26,340 INFO c.e.t.s.OrderMain [Thread-2] Thread 3 is trying to save order
-2026-12-17 07:51:32,351 INFO c.e.t.s.OrderMain [Thread-0] Thread 1 has finished saving order
-2026-12-17 07:51:32,351 INFO c.e.t.s.OrderMain [Thread-1] Thread 2 has finished saving order
-2026-12-17 07:51:32,351 INFO c.e.t.s.OrderMain [Thread-2] Thread 3 has finished saving order
-2026-12-17 07:52:20,291 INFO c.e.t.s.OrderMain [Thread-2] Thread 3 is trying to save order
-2026-12-17 07:52:20,291 INFO c.e.t.s.OrderMain [Thread-0] Thread 1 is trying to save order
-2026-12-17 07:52:20,291 INFO c.e.t.s.OrderMain [Thread-1] Thread 2 is trying to save order
-2026-12-17 07:52:26,298 INFO c.e.t.s.OrderMain [Thread-2] Thread 3 has finished saving order
-2026-12-17 07:52:26,303 INFO c.e.t.s.OrderMain [Thread-0] Thread 1 has finished saving order
-2026-12-17 07:52:26,304 INFO c.e.t.s.OrderMain [Thread-1] Thread 2 has finished saving order
+2026-12-21 07:31:18,464 INFO c.e.t.v.Main [Thread-0] com.emexo.thread1.volatile1.Employee@6e210442
+2026-12-21 07:31:18,464 INFO c.e.t.v.Main [Thread-1] com.emexo.thread1.volatile1.Employee@6e210442
+2026-12-21 07:31:24,685 INFO c.e.t.v.Main [Thread-0] 2007309485
+2026-12-21 07:31:24,685 INFO c.e.t.v.Main [Thread-1] 2007309485
+2026-12-21 07:31:38,154 INFO c.e.t.v.Main [Thread-1] 2007309485
+2026-12-21 07:31:38,154 INFO c.e.t.v.Main [Thread-0] 2007309485
+2026-12-21 07:31:42,252 INFO c.e.t.v.Main [Thread-0] 2007309485
+2026-12-21 07:31:42,252 INFO c.e.t.v.Main [Thread-1] 2007309485
+2026-12-21 07:31:45,770 INFO c.e.t.v.Main [Thread-1] 2007309485
+2026-12-21 07:31:45,770 INFO c.e.t.v.Main [Thread-0] 2007309485
+2026-12-21 07:31:48,471 INFO c.e.t.v.Main [Thread-1] 2007309485
+2026-12-21 07:31:48,471 INFO c.e.t.v.Main [Thread-0] 2007309485
+2026-12-21 07:53:59,200 INFO c.e.t.s.Ticket [Thread-0] Thread-0 got a ticket
+2026-12-21 07:53:59,200 INFO c.e.t.s.Ticket [Thread-1] Thread-1 got a ticket
+2026-12-21 07:54:01,211 INFO c.e.t.s.Ticket [Thread-2] Thread-2 got a ticket
+2026-12-21 07:54:01,211 INFO c.e.t.s.Ticket [Thread-3] Thread-3 got a ticket
+2026-12-21 07:54:03,215 INFO c.e.t.s.Ticket [Thread-4] Thread-4 got a ticket
+2026-12-21 07:54:07,563 INFO c.e.t.s.Ticket [Thread-0] Thread-0 got a ticket
+2026-12-21 07:54:07,563 INFO c.e.t.s.Ticket [Thread-2] Thread-2 got a ticket
+2026-12-21 07:54:16,572 INFO c.e.t.s.Ticket [Thread-3] Thread-3 got a ticket
+2026-12-21 07:54:16,572 INFO c.e.t.s.Ticket [Thread-1] Thread-1 got a ticket
+2026-12-21 07:54:25,576 INFO c.e.t.s.Ticket [Thread-4] Thread-4 got a ticket
+2026-12-21 07:54:43,310 INFO c.e.t.s.Ticket [Thread-1] Thread-1 got a ticket
+2026-12-21 07:54:43,310 INFO c.e.t.s.Ticket [Thread-0] Thread-0 got a ticket
+2026-12-21 07:54:43,310 INFO c.e.t.s.Ticket [Thread-2] Thread-2 got a ticket
+2026-12-21 07:54:52,318 INFO c.e.t.s.Ticket [Thread-3] Thread-3 got a ticket
+2026-12-21 07:54:52,318 INFO c.e.t.s.Ticket [Thread-4] Thread-4 got a ticket

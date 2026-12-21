@@ -8,17 +8,17 @@ import java.util.concurrent.locks.ReentrantLock;
 
 @Log4j2
 public class Counter {
-    private AtomicInteger value = new AtomicInteger();
+    private AtomicInteger count = new AtomicInteger(0);
 
-    public  void increment() {
-       value.incrementAndGet();
+    public void increment() {
+       count.incrementAndGet();
     }
 
-    public  void decrement() {
-        value.decrementAndGet();
+    public void decrement() {
+        count.decrementAndGet();
     }
 
     public int get() {
-        return value.get();
+        return count.get();
     }
 }
